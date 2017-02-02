@@ -70,4 +70,6 @@ Direction of selected places is displayed after clicking the Get Directions butt
 
 After viewing Direction and weather for desired locations the user can "Log-Out" from his profile. Inorder to check the quality of the code, the code is checked in JsLint.
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_2/Documentation/JsLint.png)
+
 
