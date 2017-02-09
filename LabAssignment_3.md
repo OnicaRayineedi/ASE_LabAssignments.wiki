@@ -83,6 +83,10 @@ Username and password are parameters passed to the Login page. Login using OAuth
 
 ![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_3/Documentation/Wirerframe-Login.PNG)
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_3/Documentation/Wireframe-login1.PNG)
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_3/Documentation/Wireframe-login2.PNG)
+
 **Registration:**
 
 The new user needs to fill out the registration form in order to redirect to the Home Page.
