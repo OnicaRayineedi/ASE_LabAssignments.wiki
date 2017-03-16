@@ -68,6 +68,10 @@ Performance of the application is determined using a testing tool called YSLOW.
 
 ![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_8/Documentation/Yslow4.png)
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_8/Documentation/YSlow-Comp.png)
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_8/Documentation/Yslow-Stats.png)
+
 ### Android Application:
 
 The above application when deployed in an Android device
