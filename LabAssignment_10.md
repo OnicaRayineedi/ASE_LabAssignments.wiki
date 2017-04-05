@@ -37,15 +37,22 @@ Login page consists of Username and Password attributes of Admin, after successf
 
 * Main Login Page:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/empty%20login%20page.JPG)
+
 * Entering Details in Login Page:
 
-MongoDB connection is made using MONGO-URL: mongodb://ASEDB:Ase1234@ds035613.mlab.com:35613/grocery_database). If there are no details then null values are displayed in Home screen. 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/login%20page%20admin.JPG)
+
+MongoDB connection is made using MONGO-URL: mongodb://ASEDB:123456@ds151450.mlab.com:51450/aselab. If there are no details then null values are displayed in Home screen. 
 
 * MongoDB Sscreenshots:
 
 when there are no details:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/EmptyMLab.PNG)
+
 After Admin adding the details of students, the student details are stored in MongoDB  and are displayed on HomeScreen.
+
 
 ### Registration Page:
 
@@ -53,9 +60,25 @@ Registration page consists of First Name, last Name, email, marks and grade attr
 
 ### Screenshots of Registration page:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/empty%20register%20page.JPG)
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/Reg%20table.PNG)
 
-These details after adding to student table they get stored in Mongo-DB
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/details%20Reg.PNG)
+
+**These details after adding to student table they get stored in Mongo-DB**
+
+**With One User:**
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/with%20one%20user.JPG)
+
+**With Second User:**
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/with%20second%20user.JPG)
+
+**With Another User:**
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/adding%20another%20user.JPG)
 
 Details which are stored in MongoDB are later displayed in Home page which can be viewed, updated or deleted by the Admin after successful login.
 
@@ -67,11 +90,21 @@ Home Page consists of Students details and Update, delete functions by using whi
 
 * Main Home Page: 
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/to%20view%20all%20students.JPG)
+
 * Deleting Student Details: 
 
 Student ID acts as a primary key in order to delete a Particular student Details.
 
-After Successful Deletion Home page will get redirected to a page where a message will get displayed stating the successful deletion.
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/to%20delete.JPG)
+
+After Successful Deletion
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/result%20after%20deletion.JPG)
+
+Home page will get redirected to a page where a message will get displayed stating the successful deletion.
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/deletesucess.png)
 
 * Updating Student Details:
 
@@ -79,9 +112,15 @@ Apart from adding new students, admin can update the student details too. The up
 
 * Home page Before updating the Details:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/to%20update.JPG)
+
 * After Successfully updating the details:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/updatesucess.png)
+
 * Updated student records:
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/updated.JPG)
 
 ### References:
 
