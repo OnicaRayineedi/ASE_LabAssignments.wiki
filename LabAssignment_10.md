@@ -22,12 +22,21 @@ CRUD Operations are performed in MongoDB using REST Service. This web Applicatio
 
 * Home Page consists of Students details and Update, delete functions by using which Admin can Update or delete the Student details
 
-RAR File:
+RAR File: 
+
+https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Source/MongoRestApplication.zip
 
 Finally, This Application is deployed in AWS. A link which is generated after deployment enables the public view of the application.
 
+AWS link: http://sample-env.d8rpnbaxy3.us-west-2.elasticbeanstalk.com/ 
+
 ### Screenshots of AWS:
 
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/AWS1.png)
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/AWS2.png)
+
+![](https://github.com/OnicaRayineedi/ASE_LabAssignments/blob/master/LabAssignment_10/Documentation/AWS.PNG)
 
 ### Login Page of ADMIN:
 
